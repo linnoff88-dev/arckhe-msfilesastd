@@ -1,3 +1,5 @@
+[![arckhe-msfilesastd — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-msfilesastd/)
+
 # MSFilesAStd
 
 Scripts Python independentes para geracao de documentos (Word, Excel, PowerPoint e PDF).
@@ -47,23 +49,23 @@ Para mais exemplos, veja **[COMO_USAR.md](COMO_USAR.md)**.
 ## Estrutura do Projeto
 
 ```
-arckhe-msfilesastd/
-â”œâ”€â”€ .env.example         # Modelo de configuracao de APIs
-â”œâ”€â”€ INSTALACAO.md        # Guia de instalacao
-â”œâ”€â”€ COMO_USAR.md         # Guia de uso
-â”œâ”€â”€ assets/              # Imagens e recursos
-â”‚   â””â”€â”€ logo.png
-â”œâ”€â”€ out/                 # Arquivos gerados
-â”œâ”€â”€ scripts/             # Scripts de geracao
-â”‚   â”œâ”€â”€ generate_docx.py     # Gerador Word
-â”‚   â”œâ”€â”€ generate_xlsx.py     # Gerador Excel
-â”‚   â”œâ”€â”€ generate_pptx.py     # Gerador PowerPoint
-â”‚   â”œâ”€â”€ generate_pdf.py      # Gerador PDF
-â”‚   â”œâ”€â”€ gerar_imagem.py      # Gerador de imagens
-â”‚   â”œâ”€â”€ exemplo_com_llm.py   # Script principal com LLM
-â”‚   â”œâ”€â”€ llm_config.py        # Configuracoes de API
-â”‚   â””â”€â”€ README.md            # Documentacao tecnica
-â””â”€â”€ reference/           # Arquivos de referencia
+MSFilesAStd/
+├── .env.example         # Modelo de configuracao de APIs
+├── INSTALACAO.md        # Guia de instalacao
+├── COMO_USAR.md         # Guia de uso
+├── assets/              # Imagens e recursos
+│   └── logo.png
+├── out/                 # Arquivos gerados
+├── scripts/             # Scripts de geracao
+│   ├── generate_docx.py     # Gerador Word
+│   ├── generate_xlsx.py     # Gerador Excel
+│   ├── generate_pptx.py     # Gerador PowerPoint
+│   ├── generate_pdf.py      # Gerador PDF
+│   ├── gerar_imagem.py      # Gerador de imagens
+│   ├── exemplo_com_llm.py   # Script principal com LLM
+│   ├── llm_config.py        # Configuracoes de API
+│   └── README.md            # Documentacao tecnica
+└── reference/           # Arquivos de referencia
 ```
 
 ## Scripts Disponiveis
@@ -90,7 +92,3 @@ arckhe-msfilesastd/
 - **[INSTALACAO.md](INSTALACAO.md)** - Como instalar e configurar
 - **[COMO_USAR.md](COMO_USAR.md)** - Exemplos de uso
 - **[scripts/README.md](scripts/README.md)** - Documentacao tecnica dos scripts
-
----
-
-Projeto  - ARCKHÉe
