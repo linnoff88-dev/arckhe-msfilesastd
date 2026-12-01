@@ -47,7 +47,7 @@ Para mais exemplos, veja **[COMO_USAR.md](COMO_USAR.md)**.
 ## Estrutura do Projeto
 
 ```
-MSFilesAStd/
+arckhe-msfilesastd/
 â”œâ”€â”€ .env.example         # Modelo de configuracao de APIs
 â”œâ”€â”€ INSTALACAO.md        # Guia de instalacao
 â”œâ”€â”€ COMO_USAR.md         # Guia de uso
