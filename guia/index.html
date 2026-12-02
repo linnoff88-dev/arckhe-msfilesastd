@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-msfilesastd — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-msfilesastd/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-msfilesastd</h1><p>Scripts Python independentes para geracao de documentos (Word, Excel, PowerPoint e PDF).</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-msfilesastd/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-msfilesastd/guia/">Guia</a></div>
+<div class="wrap">
+<p><a href="capa/capa.png">![arckhe-msfilesastd — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-msfilesastd/)</p>
+<h1>MSFilesAStd</h1>
+<p>Scripts Python independentes para geracao de documentos (Word, Excel, PowerPoint e PDF).</p>
+<p>Funciona com qualquer LLM ou de forma standalone.</p>
+<h2>Requisitos</h2>
+<ul>
+<li><strong>Python</strong> (3.8+) - https://python.org/</li>
+</ul>
+<h2>Instalacao Rapida</h2>
+<pre>
+pip install python-docx openpyxl python-pptx reportlab openai python-dotenv replicate
+</pre>
+<p>Para instrucoes detalhadas, veja <strong><a href="INSTALACAO.md">INSTALACAO.md</a></strong>.</p>
+<h2>Como Usar</h2>
+<h3>Gerar documentos com LLM:</h3>
+<pre>
+# Excel
+python scripts/exemplo_com_llm.py &quot;vendas mensais 2024&quot; xlsx
+
+# Word
+python scripts/exemplo_com_llm.py &quot;relatorio trimestral&quot; docx
+
+# PowerPoint
+python scripts/exemplo_com_llm.py &quot;apresentacao de resultados&quot; pptx
+
+# Imagem
+python scripts/gerar_imagem.py &quot;logo minimalista tech&quot;
+</pre>
+<h3>Gerar documentos de exemplo (sem LLM):</h3>
+<pre>
+python scripts/generate_xlsx.py out/teste.xlsx
+python scripts/generate_docx.py out/teste.docx
+python scripts/generate_pptx.py out/teste.pptx
+python scripts/generate_pdf.py out/teste.pdf
+</pre>
+<p>Para mais exemplos, veja <strong><a href="COMO_USAR.md">COMO_USAR.md</a></strong>.</p>
+<h2>Estrutura do Projeto</h2>
+<pre>
+MSFilesAStd/
+├── .env.example         # Modelo de configuracao de APIs
+├── INSTALACAO.md        # Guia de instalacao
+├── COMO_USAR.md         # Guia de uso
+├── assets/              # Imagens e recursos
+│   └── logo.png
+├── out/                 # Arquivos gerados
+├── scripts/             # Scripts de geracao
+│   ├── generate_docx.py     # Gerador Word
+│   ├── generate_xlsx.py     # Gerador Excel
+│   ├── generate_pptx.py     # Gerador PowerPoint
+│   ├── generate_pdf.py      # Gerador PDF
+│   ├── gerar_imagem.py      # Gerador de imagens
+│   ├── exemplo_com_llm.py   # Script principal com LLM
+│   ├── llm_config.py        # Configuracoes de API
+│   └── README.md            # Documentacao tecnica
+└── reference/           # Arquivos de referencia
+</pre>
+<h2>Scripts Disponiveis</h2>
+<table>
+<tr><th>Script</th><th>Formato</th><th>Biblioteca</th></tr>
+<tr><th>`generate_docx.py`</th><th>Word (.docx)</th><th>python-docx</th></tr>
+<tr><th>`generate_xlsx.py`</th><th>Excel (.xlsx)</th><th>openpyxl</th></tr>
+<tr><th>`generate_pptx.py`</th><th>PowerPoint (.pptx)</th><th>python-pptx</th></tr>
+<tr><th>`generate_pdf.py`</th><th>PDF (.pdf)</th><th>reportlab</th></tr>
+<tr><th>`gerar_imagem.py`</th><th>Imagens (PNG)</th><th>Replicate/OpenAI</th></tr>
+</table>
+<h2>APIs Suportadas</h2>
+<table>
+<tr><th>API</th><th>Uso</th></tr>
+<tr><th>OpenAI</th><th>GPT-4 + DALL-E</th></tr>
+<tr><th>OpenRouter</th><th>Acesso a varias LLMs</th></tr>
+<tr><th>Together AI</th><th>LLMs mais baratas</th></tr>
+<tr><th>Replicate</th><th>Geracao de imagens</th></tr>
+</table>
+<h2>Documentacao</h2>
+<ul>
+<li><strong><a href="INSTALACAO.md">INSTALACAO.md</a></strong> - Como instalar e configurar</li>
+<li><strong><a href="COMO_USAR.md">COMO_USAR.md</a></strong> - Exemplos de uso</li>
+<li><strong><a href="scripts/README.md">scripts/README.md</a></strong> - Documentacao tecnica dos scripts</li>
+</ul>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-msfilesastd">arckhe-msfilesastd</a></div>
+</body>
+</html>
