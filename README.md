@@ -1,4 +1,4 @@
-[![arckhe-msfilesastd — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-msfilesastd/)
+[![arckhe-msfilesastd — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-msfilesastd/guia/)
 
 # MSFilesAStd
 
